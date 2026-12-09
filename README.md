@@ -32,29 +32,29 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-08 by Eastern Caribbean Central Bank — 20 rates. Updated 2026-12-08.</summary>
+<summary>Table as text: published 2026-12-09 by Eastern Caribbean Central Bank — 20 rates. Updated 2026-12-09.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | XCD | reference | 0.73509 |
-| AUD | XCD | reference | 1.77471 |
+| AUD | XCD | reference | 1.77863 |
 | BBD | XCD | reference | 1.35 |
 | BZD | XCD | reference | 1.35 |
-| CAD | XCD | reference | 1.89394 |
-| CHF | XCD | reference | 3.15845 |
-| CNY | XCD | reference | 0.40448 |
-| DKK | XCD | reference | 0.39199 |
-| EUR | XCD | reference | 2.92964 |
-| GBP | XCD | reference | 3.50622 |
+| CAD | XCD | reference | 1.8948 |
+| CHF | XCD | reference | 3.15882 |
+| CNY | XCD | reference | 0.40444 |
+| DKK | XCD | reference | 0.39252 |
+| EUR | XCD | reference | 2.93369 |
+| GBP | XCD | reference | 3.51689 |
 | GYD | XCD | reference | 0.013 |
-| JMD | XCD | reference | 0.01705 |
-| JPY | XCD | reference | 0.01681 |
+| JMD | XCD | reference | 0.01704 |
+| JPY | XCD | reference | 0.01675 |
 | KRW | XCD | reference | 0.00204 |
-| KWD | XCD | reference | 8.5649 |
-| NOK | XCD | reference | 0.27282 |
-| NZD | XCD | reference | 1.45746 |
-| SEK | XCD | reference | 0.26082 |
-| TTD | XCD | reference | 0.40279 |
+| KWD | XCD | reference | 8.55703 |
+| NOK | XCD | reference | 0.27369 |
+| NZD | XCD | reference | 1.4634 |
+| SEK | XCD | reference | 0.26071 |
+| TTD | XCD | reference | 0.40241 |
 | USD | XCD | reference | 2.7 |
 
 </details>
